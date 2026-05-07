@@ -1,0 +1,34 @@
+{
+  "Request to Config 3" : {
+    "transaction" : "Request to Config 3",
+    "sampleCount" : 20049,
+    "errorCount" : 2543,
+    "errorPct" : 12.683925,
+    "meanResTime" : 9284.338370991058,
+    "medianResTime" : 8682.0,
+    "minResTime" : 338.0,
+    "maxResTime" : 28393.0,
+    "pct1ResTime" : 16949.0,
+    "pct2ResTime" : 19343.0,
+    "pct3ResTime" : 23660.0,
+    "throughput" : 29.711465789356687,
+    "receivedKBytesPerSec" : 6.581884213514575,
+    "sentKBytesPerSec" : 4.584386322967146
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 20049,
+    "errorCount" : 2543,
+    "errorPct" : 12.683925,
+    "meanResTime" : 9284.338370991058,
+    "medianResTime" : 8682.0,
+    "minResTime" : 338.0,
+    "maxResTime" : 28393.0,
+    "pct1ResTime" : 16949.0,
+    "pct2ResTime" : 19343.0,
+    "pct3ResTime" : 23660.0,
+    "throughput" : 29.711465789356687,
+    "receivedKBytesPerSec" : 6.581884213514575,
+    "sentKBytesPerSec" : 4.584386322967146
+  }
+}
